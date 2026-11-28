@@ -800,7 +800,7 @@ class Disable_Wp_Notification_Admin {
 						</defs>
 						<path d="M 13,13 L 50,13 C 71,13 87,29 87,50 C 87,71 71,87 50,87 L 13,87 L 43,50 Z" fill="currentColor" mask="url(#dwpn-logo-mask-settings)" />
 					</svg>
-					<span class="dwpn-brand-text"><?php esc_html_e( 'Disable WP Notification', 'disable-wp-notification' ); ?> <span class="dwpn-version-badge">v4.3</span></span>
+					<span class="dwpn-brand-text"><?php esc_html_e( 'Disable WP Notification', 'disable-wp-notification' ); ?> <span class="dwpn-version-badge">v4.4</span></span>
 				</div>
 				<p class="dwpn-tagline"><?php esc_html_e( 'Keep your WordPress dashboard clean and focused. Automatically disable cluttering administrative alerts and collect them into a central, easy-to-read Notification Center.', 'disable-wp-notification' ); ?></p>
 			</div>

@@ -5,9 +5,9 @@ Plugin URI: https://sourabhagrawal.com/disable-wp-notification
 Donate link: https://wordpress.org/support/plugin/disable-wp-notification/reviews/#new-post
 Tags: disable notifications, block notices, clean dashboard, disable plugin updates, remove admin notices
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 4.3
+Stable tag: 4.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -93,12 +93,14 @@ You can open a support ticket directly from the **Support & Feedback** tab insid
 
 == Changelog ==
 
+= 4.4 =
+* Confirmed compatibility with WordPress 7.2 and PHP 8.6.
+
 = 4.3 =
 * Added individual **Dismiss Alert** action to notice cards in the **Disabled Alerts History** tab.
 * Added **Clear All Alerts** bulk action to the Disabled Alerts History section.
 * Fixed notice content body visibility.
-* Updated compatibility for WordPress 7.1+ / 6.x and PHP 8.1 - PHP 8.4.
-* Added exclusion rules protecting Gutenberg block snackbars and Site Health status indicators.
+* Updated compatibility for WordPress 7.1 / 6.x and PHP 8.1 - PHP 8.4.
 * Fixed HTML5 compliance.
 
 = 4.2 =
@@ -154,5 +156,5 @@ You can open a support ticket directly from the **Support & Feedback** tab insid
 
 == Upgrade Notice ==
 
-= 4.3 =
-Recommended update: Adds individual alert dismissal in Disabled Alerts History, fixes notice body visibility, and adds full WordPress 7.1 and PHP 8.4 compatibility.
+= 4.4 =
+Recommended update: Full compatibility confirmed for WordPress 7.2 and PHP 8.6.
